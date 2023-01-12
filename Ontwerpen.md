@@ -1,0 +1,1 @@
+Op basis van de user story heb ik een schets getekend om een idee te hebben van hoe de checklist ongeveer moest er uit zien
